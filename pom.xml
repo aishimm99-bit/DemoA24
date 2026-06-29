@@ -16,18 +16,7 @@
 			<artifactId>testng</artifactId>
 			<version>7.10.2</version>
 		 </dependency>
-
-
-
-
-
-
-
-        <dependency>
-        	<groupId>Qspiders</groupId>
-        	<artifactId>Basic_selenium</artifactId>
-        	<version>0.0.1-SNAPSHOT</version>
-        </dependency>
+  
   </dependencies>
   <profiles>
 	
@@ -49,15 +38,5 @@
 </build>
 </profile>
 	</profiles>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   
 </project>

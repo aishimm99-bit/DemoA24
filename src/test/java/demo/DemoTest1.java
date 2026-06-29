@@ -7,6 +7,8 @@ public class DemoTest1 {
 public void movieTest()
 {
 	System.out.println("Cocktail2");
+	System.out.println("Obsession");
+	System.out.println("Titanic");
 }
 
 }
